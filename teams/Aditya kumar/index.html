@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PricePulse | Smart Price Intelligence</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <h2>⚡ PricePulse</h2>
+
+        <nav>
+            <a href="#" class="active">Dashboard</a>
+            <a href="#">Products</a>
+            <a href="#">Competitor Analysis</a>
+            <a href="#">Sales Analytics</a>
+            <a href="#">Price Alerts</a>
+        </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <header>
+            <div>
+                <h1>Price Intelligence Dashboard</h1>
+                <p>Monitor prices, competitors and market trends.</p>
+            </div>
+            <button id="refreshBtn">↻ Refresh Data</button>
+        </header>
+
+        <!-- Statistics -->
+        <section class="stats">
+
+            <div class="stat-card">
+                <h3>Total Products</h3>
+                <h2 id="totalProducts">8</h2>
+            </div>
+
+            <div class="stat-card">
+                <h3>Average Price</h3>
+                <h2 id="averagePrice">₹0</h2>
+            </div>
+
+            <div class="stat-card">
+                <h3>Competitors</h3>
+                <h2>3</h2>
+            </div>
+
+            <div class="stat-card">
+                <h3>Price Alerts</h3>
+                <h2 id="priceAlerts">0</h2>
+            </div>
+
+        </section>
+<!-- Competitor Analysis -->
+<section class="product-section" id="competitorAnalysis">
+
+    <h2>🏆 Competitor Price Analysis</h2>
+    <p>Compare your product prices with competitors.</p>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Product</th>
+                <th>Our Price</th>
+                <th>FarmRoot</th>
+                <th>PureBasket</th>
+                <th>DesiHarvest</th>
+                <th>Lowest Price</th>
+                <th>Recommendation</th>
+            </tr>
+        </thead>
+
+        <tbody id="competitorTable">
+        </tbody>
+    </table>
+
+</section>
+        <!-- Product Table -->
+        <section class="product-section">
+            <h2>Product Price Monitoring</h2>
+
+            <input type="text" id="searchInput"
+                placeholder="Search products...">
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Product</th>
+                        <th>Category</th>
+                        <th>Cost Price</th>
+                        <th>Current Price</th>
+                        <th>Stock</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody id="productTable">
+                </tbody>
+            </table>
+        </section>
+
+        <footer>
+            <p>PricePulse © 2026 | Smart Price Intelligence</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
